@@ -23,6 +23,9 @@ contents:
     - agentic
 
   # academic-flavored sections dropped from the industry-facing short CV
+  community:
+    - d3a-2026
+    - diffsys-2025
   teaching: []
   talks: []
   awards: []

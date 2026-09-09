@@ -3,14 +3,22 @@ template: cv
 contents:
   education:
     - phd
-    - isp
-    - mscthesis
     - undergrad
 
   jobs:
     - pasteur
     - gras
+    - veros
     - hiwi
+
+  technology:
+    - diffprog
+    - ml
+    - python
+    - otherlang
 
   # temporarily suppressed until refreshed with recent talks
   talks: []
+
+  teaching:
+    - theses

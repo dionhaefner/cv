@@ -1,6 +1,6 @@
 personal:
   name: Dion Häfner
-  jobtitle: PhD ~|~ Scientific ML & Differentiable Simulation ~|~ Open Source ~|~ R&D Lead
+  jobtitle: Scientific ML ~|~ Differentiable Simulation ~|~ HPC ~|~ Open Source
   address: Malmö, Sweden
   email: mail@dionhaefner.de
   github: dionhaefner
@@ -12,18 +12,18 @@ personal:
 
 
 tagline: >
-  I am a physical scientist and research engineer who pushes the boundaries of
-  scientific ML and computing through use-inspired research: differentiable simulators, physics-infused ML, and the
-  open-source infrastructure that lets them compose at scale to solve real problems. I have spent my career at
-  the interface of research, engineering, and product, and enjoy leading teams there.
-
-  I develop data-driven systems that help humans understand and navigate
-  the physical world.
+  I am a physical scientist and research engineer who builds data-driven systems
+  that help humans understand and navigate the physical world. I do this through
+  use-inspired research on differentiable simulators, Physics-AI, and the
+  open-source infrastructure that lets them compose at scale. I have spent my
+  career at the interface of research, engineering, and product, and enjoy
+  leading teams there.
 
 tagline_short: >
-  I am a physical scientist and research engineer who pushes the boundaries of
-  scientific ML and computing through use-inspired research: differentiable simulators, physics-infused ML, and the
-  open-source infrastructure that lets them compose at scale to solve real problems.
+  I am a physical scientist and research engineer who builds data-driven systems
+  that help humans understand and navigate the physical world. I do this through
+  use-inspired research on differentiable simulators, Physics-AI, and the
+  open-source infrastructure that lets them compose at scale.
 
 jobs:
   pasteur:
@@ -43,14 +43,14 @@ jobs:
       product-facing initiatives it powers.
 
       Beyond Tesseract I carry cross-cutting technical responsibility spanning
-      differentiable programming, Physics-AI, and probabilistic technologies,
-      as well as people responsibility as the team continues to grow.
+      differentiable programming, Physics-AI, and probabilistic technologies. As
+      R&D lead I also own our R&D processes, hiring, and people management.
     description: >
       I joined Pasteur Labs at around five people and helped grow it past fifty,
       building most of its core technology stack from the ground up.
       Today I own \highlight{Tesseract}, our software ecosystem for differentiable
       scientific computing at scale, spanning open source, research, and product-facing work
-      --- alongside cross-cutting technical and people responsibility.
+      --- alongside cross-cutting technical responsibility, hiring, and people management.
 
   gras:
     company: DHI GRAS
@@ -65,7 +65,7 @@ jobs:
       times by over 3 orders of magnitude (from weeks to hours), while
       minimizing human supervision.
     description: >
-      At DHI GRAS, I built robust data pipelines at the Terabyte scale, powerful statistical 
+      At DHI GRAS, I built robust data pipelines at the terabyte scale, powerful statistical 
       / data science applications, and optimized remote sensing workflows.
 
   veros:
@@ -75,13 +75,11 @@ jobs:
     start: 01-01-2017
     end: 01-08-2017
     long-description: >
-      I am the main developer of a full-blown, distributed ocean model
-      written in pure Python / JAX with full GPU support (\emph{Veros},
-      available on GitHub).
+      I developed the first version of the Veros ocean model, a full-fledged,
+      distributed high-performance ocean simulator in Python (see software projects).
     description: >
-      During this time, I developed the first version of the Veros ocean model,
-      a full-fledged, distributed high-performance ocean simulator in Python 
-      (see software projects).
+      I developed the first version of the Veros ocean model, a full-fledged,
+      distributed high-performance ocean simulator in Python (see software projects).
 
   hiwi:
     company: Institute of Environmental Physics
@@ -105,12 +103,15 @@ education:
     title: PhD in Physical Oceanography
     institution: University of Copenhagen
     long-description: >
-      Conducted at the Niels Bohr Institute (Prof. Markus Jochum). 
-      I inferred the relative importance of hypothesized causes
-      of extreme ocean waves (``rogue waves'') in the real world.
-      To this end, I analyzed over 1 Terabyte of observational data
-      with data mining and probabilistic machine learning to extract
-      robust, causal insights.
+      Thesis \emph{``An Ocean of Data -- Inferring the causes of real-world rogue waves''},
+      conducted at the Niels Bohr Institute (Prof. Markus Jochum).
+      I analyzed over 1 terabyte of observational data with data mining and
+      probabilistic machine learning to infer the relative importance of the
+      hypothesized causes of rogue waves in the real ocean.
+
+      Includes a 3-month research visit to the Image Processing Lab,
+      University of Valencia (Prof. Gustau Camps-Valls) in 2021, on
+      machine learning for understanding climate models.
     description: >
       In my project, I used machine learning on large amounts of
       real-world data to infer the physical mechanisms behind extreme ocean
@@ -150,13 +151,13 @@ education:
     title: BSc and MSc in Physics
     institution: Heidelberg University
     long-description: >
-      GPA of 1.3 and 1.2, respectively (``very good'').
-      Exchange year at KTH Stockholm in 2014.
-      Specialization on computational physics.
+      Specialization in computational physics. External Master's thesis
+      \emph{``Frictional Control of Cross-Equatorial Flow''} in physical
+      oceanography at the Niels Bohr Institute, University of Copenhagen
+      (Prof. Markus Jochum).
     description: >
-      GPA of 1.3 and 1.2, respectively (``very good'').
-      Exchange year at KTH Stockholm in 2014.
-      Specialization on computational physics.
+      Specialization in computational physics. Master's thesis in physical
+      oceanography at the Niels Bohr Institute, University of Copenhagen.
 
   msc:
     start: 01-09-2015
@@ -189,7 +190,6 @@ education:
     description: >
       GPA of 1.3 (``very good'').
 
-
 software:
   tesseract:
     title: Tesseract --- Universal, autodiff-native components for scientific computing
@@ -212,7 +212,7 @@ software:
   terracotta:
     title: Terracotta --- A light-weight geospatial raster tile server
     description: >
-      Terracotta is a minimal, east-to-use, cloud-ready raster tile server,
+      Terracotta is a minimal, easy-to-use, cloud-ready raster tile server,
       leveraging the cloud-optimized GeoTiff format and a modern geospatial 
       Python stack.
     website: https://github.com/DHI-GRAS/terracotta
@@ -232,7 +232,7 @@ projects:
     start: 01-01-2025
     end: 30-06-2028
     funding_agency: Danish Council for Independent Research - Natural Sciences
-    funding_amount: 3M DKK
+    funding_amount: 3M DKK (approx.~400k EUR)
     funding_id: DFF-1:4283-00076B
     description: >
       I am co-PI on the MADGOD project (supervising 1 PhD student), which aims 
@@ -244,10 +244,10 @@ teaching:
   theses: >
     Formal co-advisor to 1 PhD student, 1 MSc student, 1 BSc student at Niels Bohr Institute.
     Closely involved in 5 MSc projects from other departments / universities.
-  courses: >
-    3 TA assignments in Physics MSc courses at the Niels Bohr Institute.
-    Nominated for biannual TA prize in 2021.
 
+  courses: >
+    Teaching assistant for 3 MSc courses in physics at the Niels Bohr Institute.
+    Nominated for the Faculty of Science teaching assistant prize in 2021.
 
 technology:
   ml:
@@ -259,8 +259,8 @@ technology:
   diffprog:
     title: Differentiable programming & simulation
     long-description: >
-      Deep expertise in \highlight{automatic differentiation (AD)} and
-      \highlight{differentiable physics}: I build and compose gradient-propagating
+      Deep expertise in automatic differentiation (AD) and
+      differentiable physics: I build and compose gradient-propagating
       simulators (forward / reverse / higher-order AD, custom adjoints, implicit
       differentiation) so that entire pipelines become end-to-end optimizable for
       gradient-based inference, calibration, and design.
@@ -268,26 +268,23 @@ technology:
   agentic:
     title: Agentic & AI-assisted workflows
     long-description: >
-      Hands-on with \highlight{agentic workflows} and LLM-driven developer tooling:
+      Hands-on with agentic workflows and LLM-driven developer tooling:
       orchestrating coding agents, custom tools, and multi-agent pipelines to
       accelerate scientific software development.
 
   python:
     title: Python
     long-description: >
-      I have both deep and broad experience with the modern Python stack,
-      especially concerning \highlight{data analysis, machine learning, visualization, 
-      and scientific computing}, but also general SWE and application development. 
-      Be it NumPy, JAX, PyTorch, Numba, Cython, pydantic, streamlit, xarray, pandas,
-      flask, FastAPI, ruff, uv, matplotlib, pyvista --- I have used Python
-      in all its facets.
+      Deep and broad experience with the modern Python stack, from
+      scientific computing, machine learning, and data analysis
+      to general software engineering and application development.
 
   otherlang:
     title: Systems, GPU & HPC
     long-description: >
-      Solid C and C++. Hands-on \highlight{HPC and cloud} at scale, including
-      \highlight{low-level CUDA / GPU} work. I \highlight{optimize performance across the
-      hardware / software stack}, often for order-of-magnitude speed-ups.
+      Solid C and C++. Hands-on HPC and cloud at scale, including
+      low-level CUDA / GPU work. I optimize performance across the
+      hardware / software stack, often for order-of-magnitude speed-ups.
 
   tools:
     title: Tools
@@ -300,9 +297,12 @@ technology:
       I am comfortable working in all operating systems, and am familiar with system
       administration tasks, including all major cloud providers.
 
-
 talks:
   invited:
+    lorentz-2027:
+      type: Invited talk
+      date: 15-02-2027
+      venue: "Lorentz Center workshop ``Differentiable Programming: JAX for Science'', Leiden, The Netherlands"
     drakkar-2022:
       title: JAX of all trades — GPU-accelerated ocean modelling in Python
       type: Keynote presentation
@@ -316,6 +316,9 @@ talks:
 
 
 community:
+  reviewing:
+    role: Frequent reviewer
+    venue: Journal of Open Source Software (JOSS), scientific journals, and machine learning workshops
   d3a-2026:
     role: Co-organizer
     venue: Physics-Informed AI for Real-World Engineering workshop @ D3A 4.0, Denmark
@@ -329,14 +332,17 @@ community:
 
 
 awards:
+  press:
+    title: Research on rogue waves (PNAS, 2023) covered by dozens of news outlets, including \emph{The Economist}
+    date: 01-11-2023
   phd-award:
-    title: Diploma of Excellence (top 10 PhD thesis of 2022)
-    institution: Faculty of SCIENCE, University of Copenhagen
+    title: Diploma of Excellence (top 10 PhD theses of 2022)
+    institution: Faculty of Science, University of Copenhagen
     date: 01-09-2022
     
   egu-vospp:
     title: Virtual Outstanding Student and PhD candidate Presentation (vOSPP)
-    institution: European Geophysical Union
+    institution: European Geosciences Union
     date: 01-11-2021
 
 

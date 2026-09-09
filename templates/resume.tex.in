@@ -117,7 +117,7 @@
 	\VAR{tagline_short.replace("\n", " ")}
 
 	\begin{column}{\maincolumnwidth}
-		\section{Recent Work Experience}
+		\section{Relevant Work Experience}
 		%% for job in jobs.values()
 		\begin{job}
 		{\VAR{job["start"].strftime("%b %Y")}}

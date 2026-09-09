@@ -92,7 +92,7 @@ def generate_latex(config, template_file, outdir, bibfile=None):
     )
 
     template = latex_jinja_env.get_template(os.path.basename(template_file))
-    outstr = template.render(**config)
+    outstr = template.render(**config, today=datetime.now())
     outfile = os.path.join(outdir, "cv.tex")
 
     with open(outfile, "w") as f:
@@ -132,6 +132,9 @@ def generate_bibliography(config, outdir):
 
         if pub.get("preprint"):
             pubstr = tag_keyword(pubstr, "preprint")
+            # arXiv metadata arrives as @misc, which biblatex sets in italics;
+            # @unpublished renders like an article title
+            pubstr = re.sub(r"^\@misc\{", "@unpublished{", pubstr, count=1)
 
         outstr.append(pubstr)
 

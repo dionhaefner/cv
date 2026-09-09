@@ -3,13 +3,12 @@ template: cv-academic
 contents:
   education:
     - phd
-    - isp
-    - mscthesis
     - undergrad
 
   jobs:
     - pasteur
     - gras
+    - veros
     - hiwi
 
   projects:
@@ -20,5 +19,6 @@ contents:
     - veros
     - mpi4jax
 
-  # temporarily suppressed until refreshed with recent talks
-  talks: []
+  teaching:
+    - theses
+    - courses

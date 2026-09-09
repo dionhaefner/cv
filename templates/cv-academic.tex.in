@@ -17,7 +17,8 @@
 \usepackage{booktabs}
 \usepackage{multirow}
 
-\usepackage[backend=biber,sorting=ymdt,maxnames=99]{biblatex}
+\usepackage[backend=biber,sorting=ymdt,maxnames=99,defernumbers=true]{biblatex}
+\AtEveryBibitem{\clearfield{issn}\clearfield{url}\clearfield{urlyear}\clearfield{urlmonth}\clearfield{urlday}}
 \bibliography{publications}
 \nocite{*}
 
@@ -162,6 +163,15 @@
 	\end{job}
 	%% endfor
 
+	%% if awards
+	\section{Awards \& Honors}
+	\begin{items}
+		%% for item in awards.values()
+		\item ({\shadyfont \VAR{item.date.year}}) \VAR{item.title}\BLOCK{if item.institution} by \VAR{item.institution}\BLOCK{endif}.
+		%% endfor
+	\end{items}
+	%% endif
+
 	%% if projects
 	\section{Academic Grants and Projects}
 	%% for item in projects.values()
@@ -170,7 +180,7 @@
 		{\VAR{item["end"].strftime("%b %Y") if item["end"] else ""}}
 		{\VAR{item["title"]}}
 		{\VAR{item["institution"]}}
-			\shady{(\VAR{item["funding_amount"]} by \VAR{item["funding_agency"]})}
+			\shady{\VAR{item["funding_agency"]}, \VAR{item["funding_amount"]}}
 
 			\VAR{item["description"]}
 	\end{job}
@@ -192,6 +202,15 @@
 	\end{job}
 	%% endfor
 
+	\printbibliography[title=Peer-reviewed Publications, notkeyword=preprint]
+	\printbibliography[title=Preprints, keyword=preprint]
+
+	%% if personal.scholar
+	\vspace{0.8ex}
+	(see also \href{https://scholar.google.com/citations?user=\VAR{personal.scholar}}{\highlight{Google Scholar}})
+	%% endif
+
+
 	%% if software
 	\section{Software Projects}
 	%% for item in software.values()
@@ -207,6 +226,24 @@
 	(see all on \href{https://github.com/\VAR{personal.github}}{\highlight{GitHub}})
 	%% endif
 
+	%% if talks and talks.invited
+	\section{Invited Talks}
+	\begin{items}
+		%% for item in talks.invited.values()
+		\item ({\shadyfont \VAR{item.date.year}\BLOCK{if item.date > today}, upcoming\BLOCK{endif}}) \BLOCK{if item.title}\emph{``\VAR{item.title}''}. \BLOCK{endif}\VAR{item.type} @ \VAR{item.venue}.
+		%% endfor
+	\end{items}
+	%% endif
+
+	%% if community
+	\section{Community}
+	\begin{items}
+		%% for item in community.values()
+		\item \BLOCK{if item.date}({\shadyfont \VAR{item.date.year}\BLOCK{if item.date > today}, upcoming\BLOCK{endif}}) \BLOCK{endif}\VAR{item.role}, \VAR{item.venue}.
+		%% endfor
+	\end{items}
+	%% endif
+
 	%% if teaching
 	\section{Teaching}
 	\begin{description}
@@ -214,41 +251,6 @@
 		\item[\VAR{key.title()}] \VAR{val}
 		%% endfor
 	\end{description}
-	%% endif
-
-	%% if talks and talks.invited
-	\section{Invited Talks}
-	\begin{items}
-		%% for item in talks.invited.values()
-		\item ({\shadyfont \VAR{item.date.year}}) \emph{``\VAR{item.title}''}. \VAR{item.type} @ \VAR{item.venue}.
-		%% endfor
-	\end{items}
-	%% endif
-
-	%% if community
-	\section{Community \& Service}
-	\begin{items}
-		%% for item in community.values()
-		\item ({\shadyfont \VAR{item.date.year}}) \VAR{item.role}, \VAR{item.venue}.
-		%% endfor
-	\end{items}
-	%% endif
-
-	%% if awards
-	\section{Awards \& Honors}
-	\begin{items}
-		%% for item in awards.values()
-		\item ({\shadyfont \VAR{item.date.year}}) \VAR{item.title} by \VAR{item.institution}.
-		%% endfor
-	\end{items}
-	%% endif
-
-	\printbibliography[title=Peer-reviewed Publications, notkeyword=preprint]
-	\printbibliography[title=Preprints, keyword=preprint]
-
-	%% if personal.scholar
-	\vspace{0.8ex}
-	(see also \href{https://scholar.google.com/citations?user=\VAR{personal.scholar}}{\highlight{Google Scholar}})
 	%% endif
 
 	%% if references

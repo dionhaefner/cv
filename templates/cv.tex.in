@@ -22,7 +22,8 @@
 \widowpenalty=10000
 \clubpenalty=10000
 
-\usepackage[backend=biber,sorting=ymdt,maxnames=99]{biblatex}
+\usepackage[backend=biber,sorting=ymdt,maxnames=99,defernumbers=true]{biblatex}
+\AtEveryBibitem{\clearfield{issn}\clearfield{url}\clearfield{urlyear}\clearfield{urlmonth}\clearfield{urlday}}
 \bibliography{publications}
 \nocite{*}
 
@@ -248,16 +249,16 @@
 	\section{Invited Talks}
 	\begin{items}
 		%% for item in talks.invited.values()
-		\item ({\shadyfont \VAR{item.date.year}}) \emph{``\VAR{item.title}''}. \VAR{item.type} @ \VAR{item.venue}.
+		\item ({\shadyfont \VAR{item.date.year}\BLOCK{if item.date > today}, upcoming\BLOCK{endif}}) \BLOCK{if item.title}\emph{``\VAR{item.title}''}. \BLOCK{endif}\VAR{item.type} @ \VAR{item.venue}.
 		%% endfor
 	\end{items}
 	%% endif
 
 	%% if community
-	\section{Community \& Service}
+	\section{Community}
 	\begin{items}
 		%% for item in community.values()
-		\item ({\shadyfont \VAR{item.date.year}}) \VAR{item.role}, \VAR{item.venue}.
+		\item \BLOCK{if item.date}({\shadyfont \VAR{item.date.year}\BLOCK{if item.date > today}, upcoming\BLOCK{endif}}) \BLOCK{endif}\VAR{item.role}, \VAR{item.venue}.
 		%% endfor
 	\end{items}
 	%% endif
@@ -266,7 +267,7 @@
 	\section{Awards \& Honors}
 	\begin{items}
 		%% for item in awards.values()
-		\item ({\shadyfont \VAR{item.date.year}}) \VAR{item.title} by \VAR{item.institution}.
+		\item ({\shadyfont \VAR{item.date.year}}) \VAR{item.title}\BLOCK{if item.institution} by \VAR{item.institution}\BLOCK{endif}.
 		%% endfor
 	\end{items}
 	%% endif
