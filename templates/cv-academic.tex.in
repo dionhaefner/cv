@@ -199,6 +199,7 @@
 
 		\VAR{item.description} %
 		%% if item.website
+		\newline\null\hfill
 		\href{\VAR{item.website}}{\shady{\VAR{item.website}}}
 		%% endif
 	%% endfor

@@ -132,16 +132,23 @@
 		%% for item in software.values()
 		\subsection{\VAR{item.title}}
 		\VAR{item.description}
-		%% if item.website
-		\href{\VAR{item.website}}{\shady{See on GitHub}}
-		%% endif
 		%% endfor
 
-		\section{Programming Skills}
-		%% for item in technology.values()
-		\subsection{\VAR{item.title}}
-		\VAR{item["long-description"]}
-		%% endfor
+		\section{Other Skills \& Interests}
+		\begin{items}
+			%% for item in other.values()
+			\item \VAR{item}
+			%% endfor
+			%% if languages
+			\item \highlight{Languages}:
+			%% for item in languages.values()
+			\VAR{item.lang} (\VAR{item.skill})%
+				%% if (not loop.last)
+				,
+				%% endif
+			%% endfor
+			%% endif
+		\end{items}
 	\end{column}%
 	\hfill
 	\begin{column}{\sidebarwidth}
@@ -155,19 +162,11 @@
 			%% endfor
 		\end{items}
 
-		\section{Other Skills \& Interests}
-		\begin{items}
-			%% for item in other.values()
-			\item \VAR{item}
-			%% endfor
-			\item \highlight{Languages}:
-			%% for item in languages.values()
-			\VAR{item.lang} (\VAR{item.skill})%
-				%% if (not loop.last)
-				,
-				%% endif
-			%% endfor
-		\end{items}
+		\section{Programming Skills}
+		%% for item in technology.values()
+		\subsection{\VAR{item.title}}
+		\VAR{item["long-description"]}
+		%% endfor
 	\end{column}
 	%
 	\end{minipage}

@@ -16,5 +16,14 @@ contents:
     - tesseract
     - veros
 
+  technology:
+    - diffprog
+    - ml
+    - otherlang
+    - agentic
+
+  # academic-flavored sections dropped from the industry-facing short CV
+  teaching: []
   talks: []
+  awards: []
   references: []

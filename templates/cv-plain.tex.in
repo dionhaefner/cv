@@ -16,6 +16,11 @@
 \usepackage{tabularx}
 \usepackage{booktabs}
 \usepackage{multirow}
+\usepackage{needspace}
+
+% discourage widows/orphans and headings stranded at a page foot
+\widowpenalty=10000
+\clubpenalty=10000
 
 \usepackage[backend=biber,sorting=ymdt,maxnames=99]{biblatex}
 \bibliography{publications}
@@ -171,6 +176,51 @@
 	\end{job}
 	%% endfor
 
+	%% if software
+	\section{Software Projects}
+	%% for item in software.values()
+		\subsection{\VAR{item.title}}
+
+		\VAR{item.description} %
+		%% if item.website
+		\newline\null\hfill
+		\href{\VAR{item.website}}{\shady{\VAR{item.website}}}
+		%% endif
+	%% endfor
+	\par\vspace{0.8ex}
+	(see all projects on \href{https://github.com/\VAR{personal.github}}{\highlight{GitHub}})
+	%% endif
+
+	%% if technology
+	\section{Programming and Technology}
+	\begin{description}
+	%% for tech in technology.values()
+	\needspace{3\baselineskip}
+	\item{\textbf{\VAR{tech.title}}} \VAR{tech["long-description"]}
+	%% endfor
+	\end{description}
+	%% endif
+
+	%% if other
+	\section{Other Skills \& Interests}
+	\begin{items}
+		%% for item in other.values()
+		\item \VAR{item}
+		%% endfor
+		%% if languages
+		\item \highlight{Languages}:
+		%% for item in languages.values()
+		\VAR{item.lang} (\VAR{item.skill})%
+			%% if (not loop.last)
+			,
+			%% else
+			.
+			%% endif
+		%% endfor
+		%% endif
+	\end{items}
+	%% endif
+
 	%% if projects
 	\section{Academic Grants and Projects}
 	%% for item in projects.values()
@@ -182,20 +232,6 @@
 			\VAR{item["description"]}
 	\end{job}
 	%% endfor
-	%% endif
-
-	%% if software
-	\section{Software Projects}
-	%% for item in software.values()
-		\subsection{\VAR{item.title}}
-
-		\VAR{item.description} %
-		%% if item.website
-		\href{\VAR{item.website}}{\shady{\VAR{item.website}}}
-		%% endif
-	%% endfor
-	\par\vspace{0.8ex}
-	(see all projects on \href{https://github.com/\VAR{personal.github}}{\highlight{GitHub}})
 	%% endif
 
 	%% if teaching
@@ -225,12 +261,29 @@
 	\end{items}
 	%% endif
 
+	%% if community
+	\section{Community \& Service}
+	\begin{items}
+		%% for item in community.values()
+		\item ({\shadyfont \VAR{item.date.year}}) \VAR{item.role}, \VAR{item.venue}.
+		%% endfor
+	\end{items}
+	%% endif
+
+	%% if publications_summary
+	\section{Publications}
+	\VAR{publications_summary}
+	%% if personal.scholar
+	See the \href{https://scholar.google.com/citations?user=\VAR{personal.scholar}}{\highlight{full list and citation metrics on Google Scholar}}.
+	%% endif
+	%% else
 	\printbibliography[title=Peer-reviewed Publications, notkeyword=preprint]
 	\printbibliography[title=Preprints, keyword=preprint]
 
 	%% if personal.scholar
 	\vspace{0.8ex}
 	(see also \href{https://scholar.google.com/citations?user=\VAR{personal.scholar}}{\highlight{Google Scholar}})
+	%% endif
 	%% endif
 
 	%% if references

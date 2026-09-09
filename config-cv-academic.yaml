@@ -19,3 +19,6 @@ contents:
     - tesseract
     - veros
     - mpi4jax
+
+  # temporarily suppressed until refreshed with recent talks
+  talks: []

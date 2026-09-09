@@ -11,3 +11,6 @@ contents:
     - pasteur
     - gras
     - hiwi
+
+  # temporarily suppressed until refreshed with recent talks
+  talks: []

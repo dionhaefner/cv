@@ -1,6 +1,6 @@
 personal:
   name: Dion Häfner
-  jobtitle: PhD ~|~ Scientific ML & Differentiable Scientific Computing ~|~ Open-Source ~|~ R&D Lead
+  jobtitle: PhD ~|~ Scientific ML & Differentiable Simulation ~|~ Open Source ~|~ R&D Lead
   address: Malmö, Sweden
   email: mail@dionhaefner.de
   github: dionhaefner
@@ -12,41 +12,45 @@ personal:
 
 
 tagline: >
-  I am a physical scientist and research engineer specialized on all things 
-  scientific computing, with industry experience in scientific machine learning / AI,
-  data engineering, and engineering leadership in a research setting. 
+  I am a physical scientist and research engineer who pushes the boundaries of
+  scientific ML and computing through use-inspired research: differentiable simulators, physics-infused ML, and the
+  open-source infrastructure that lets them compose at scale to solve real problems. I have spent my career at
+  the interface of research, engineering, and product, and enjoy leading teams there.
 
-  I develop data-driven systems that help humans understand and navigate 
+  I develop data-driven systems that help humans understand and navigate
   the physical world.
 
 tagline_short: >
-  I am a physical scientist and research engineer specialized on all things 
-  scientific computing, with industry experience in scientific machine learning / AI,
-  data engineering, and engineering leadership in a research setting. 
+  I am a physical scientist and research engineer who pushes the boundaries of
+  scientific ML and computing through use-inspired research: differentiable simulators, physics-infused ML, and the
+  open-source infrastructure that lets them compose at scale to solve real problems.
 
 jobs:
   pasteur:
     company: Pasteur Labs
-    title: Staff Research Engineer --- R&D lead
+    title: Staff Research Engineer --- R&D Lead
     location: Remote
     start: 04-04-2022
     end:
     long-description: >
-      I have been with Pasteur Labs since early on, and have had a hand in
-      building the team, culture, vision, and technology stack from the ground up.
+      I joined Pasteur Labs at around five people and helped grow it past fifty,
+      building most of its core technology stack and much of its engineering
+      culture from the ground up.
 
-      My team and I build efficient, scalable software for scientific advances in all areas
-      of simulation intelligence (SI). This includes differentiable programming,
-      fluid dynamics simulation, physics-infused machine learning, probabilistic
-      methods, and causal machine learning.
+      Today I own \highlight{Tesseract}, our software ecosystem for differentiable
+      scientific computing at scale, across all three of its faces: the open-source
+      ecosystem, the differentiable-systems research behind it, and the
+      product-facing initiatives it powers.
 
-      As R&D lead, I guide the team in technical decision making, execution, and
-      research-to-product transitions.
+      Beyond Tesseract I carry cross-cutting technical responsibility spanning
+      differentiable programming, Physics-AI, and probabilistic technologies,
+      as well as people responsibility as the team continues to grow.
     description: >
-      My team and I build efficient, scalable software for scientific advances at the interface
-      between physical simulators and modern machine learning.
-      As R&D lead, I guide the team in technical decision making, execution, and
-      research-to-product transitions.
+      I joined Pasteur Labs at around five people and helped grow it past fifty,
+      building most of its core technology stack from the ground up.
+      Today I own \highlight{Tesseract}, our software ecosystem for differentiable
+      scientific computing at scale, spanning open source, research, and product-facing work
+      --- alongside cross-cutting technical and people responsibility.
 
   gras:
     company: DHI GRAS
@@ -190,18 +194,20 @@ software:
   tesseract:
     title: Tesseract --- Universal, autodiff-native components for scientific computing
     description: >
-      I am the lead developer of Tesseract-Core/JAX/torch, an open-source ecosystem that packages
-      heterogeneous scientific software (across languages, frameworks, and hardware) into
-      self-contained, containerized components with clean CLI / REST / Python interfaces.
-      Tesseracts expose derivatives, so gradients can flow end-to-end through
-      multi-tool pipelines that mix analytic adjoints, finite differences, and autodiff.
-    website: https://github.com/pasteurlabs/tesseract-core
+      I created and lead Tesseract, an open-source ecosystem (Tesseract Core, plus
+      JAX and PyTorch bindings) that packages heterogeneous scientific software
+      across languages, frameworks, and hardware into self-contained, containerized
+      components with clean CLI / REST / Python interfaces. Because each component
+      exposes its derivatives, gradients flow end-to-end through multi-tool pipelines
+      that mix analytic adjoints, finite differences, and autodiff.
+    website: https://docs.pasteurlabs.ai/projects/tesseract-core/latest/
   veros:
     title: Veros --- A high-performance ocean model in pure Python
     description: >
-       I am the main developer and maintainer of Veros, a full-fledged 
-       ocean model capable of accurate, realistic simulations of the global ocean.
-       Veros leverages the JAX library for state-of-the-art performance on CPU and GPU clusters.
+       I created and lead Veros, a full-fledged global ocean model in pure Python,
+       capable of accurate, realistic simulations of the global ocean. Veros leverages
+       JAX for state-of-the-art performance on CPU and GPU clusters, and is used as a
+       research and teaching model in the ocean-modelling community.
     website: https://github.com/team-ocean/veros
   terracotta:
     title: Terracotta --- A light-weight geospatial raster tile server
@@ -213,8 +219,9 @@ software:
   mpi4jax:
     title: mpi4jax --- Zero-copy MPI communication of JAX arrays
     description: >
-      mpi4jax enables zero-copy, multi-host communication of JAX arrays, even from compiled code
-      and from GPU memory.
+      I co-created mpi4jax, which enables zero-copy, multi-host communication of JAX arrays,
+      even from compiled code and from GPU memory. It is an established, JOSS-published
+      building block of the JAX high-performance-computing ecosystem.
     website: https://github.com/mpi4jax/mpi4jax
 
 
@@ -234,40 +241,36 @@ projects:
 
 
 teaching:
-  courses: >
-    3 TA assignments in Physics MSc courses at the Niels Bohr Institute.
-    Nominated for biannual TA prize in 2021.
   theses: >
     Formal co-advisor to 1 PhD student, 1 MSc student, 1 BSc student at Niels Bohr Institute.
     Closely involved in 5 MSc projects from other departments / universities.
+  courses: >
+    3 TA assignments in Physics MSc courses at the Niels Bohr Institute.
+    Nominated for biannual TA prize in 2021.
 
 
 technology:
   ml:
     title: ML frameworks
     long-description: >
-      I am intimately familiar with modern machine learning and data workflows, and
-      am a power user of the JAX library ecosystem. Also scikit-learn, Tensorflow / Keras,
-      and PyMC3.
+      Power user of the JAX ecosystem, and fluent in PyTorch, scikit-learn,
+      TensorFlow / Keras, and PyMC3 across modern ML and data workflows.
 
   diffprog:
     title: Differentiable programming & simulation
     long-description: >
       Deep expertise in \highlight{automatic differentiation (AD)} and
-      \highlight{differentiable physics}: I build and compose experimental,
-      gradient-propagating simulators (forward-, reverse-, and higher-order mode AD,
-      custom adjoints and VJPs / JVPs, implicit differentiation) so that entire
-      scientific pipelines --- solvers, meshers, surrogates --- become end-to-end
-      optimizable. I combine these differentiable simulators with modern ML for
-      gradient-based inference, calibration, and design optimization.
+      \highlight{differentiable physics}: I build and compose gradient-propagating
+      simulators (forward / reverse / higher-order AD, custom adjoints, implicit
+      differentiation) so that entire pipelines become end-to-end optimizable for
+      gradient-based inference, calibration, and design.
 
   agentic:
     title: Agentic & AI-assisted workflows
     long-description: >
-      Hands-on experience designing \highlight{agentic workflows} and LLM-driven
-      developer tooling: orchestrating coding agents, building custom tools and
-      multi-agent pipelines, and integrating them into research and engineering
-      practice to accelerate scientific software development.
+      Hands-on with \highlight{agentic workflows} and LLM-driven developer tooling:
+      orchestrating coding agents, custom tools, and multi-agent pipelines to
+      accelerate scientific software development.
 
   python:
     title: Python
@@ -275,15 +278,16 @@ technology:
       I have both deep and broad experience with the modern Python stack,
       especially concerning \highlight{data analysis, machine learning, visualization, 
       and scientific computing}, but also general SWE and application development. 
-      Be it NumPy, JAX, Numba, Cython, pydantic, streamlit, xarray, pandas, 
-      flask, FastAPI, flake8, ruff, uv, matplotlib, pyvista --- I have used Python 
+      Be it NumPy, JAX, PyTorch, Numba, Cython, pydantic, streamlit, xarray, pandas,
+      flask, FastAPI, ruff, uv, matplotlib, pyvista --- I have used Python
       in all its facets.
 
   otherlang:
-    title: Other languages
+    title: Systems, GPU & HPC
     long-description: >
-      Decent knowledge of C and object-oriented programming in C++, including
-      debugging applications with GDB. Elementary knowledge of OpenCL / CUDA.
+      Solid C and C++. Hands-on \highlight{HPC and cloud} at scale, including
+      \highlight{low-level CUDA / GPU} work. I \highlight{optimize performance across the
+      hardware / software stack}, often for order-of-magnitude speed-ups.
 
   tools:
     title: Tools
@@ -293,9 +297,8 @@ technology:
       MLOps (Azure ML), testing (pytest), GUI (Qt), continuous integration
       (Github Actions), and typesetting (\LaTeX).
 
-      I am comfortable working in all operating systems, and am
-      familiar with basic administration tasks, including all major
-      cloud providers.
+      I am comfortable working in all operating systems, and am familiar with system
+      administration tasks, including all major cloud providers.
 
 
 talks:
@@ -313,6 +316,11 @@ talks:
 
 
 community:
+  d3a-2026:
+    role: Co-organizer
+    venue: Physics-Informed AI for Real-World Engineering workshop @ D3A 4.0, Denmark
+    date: 08-10-2026
+    url: https://d3aconference.dk/physics-informed-ai-for-real-world-engineering/
   diffsys-2025:
     role: Co-organizer
     venue: Differentiable Systems and Scientific Machine Learning workshop @ EurIPS 2025
@@ -333,24 +341,13 @@ awards:
 
 
 other:
-  maths: >
-    Strong \highlight{mathematical and analytical skills}, and an affection
-    for data.
-  numerics: >
-    Good theoretical foundation of \highlight{applied mathematics and scientific
-    computing} (including ODE / PDE solvers, numerical optimization,
-    signal processing, and automatic differentiation).
   bayes: >
-    A knack for probabilistic reasoning and \highlight{Bayesian data analysis}.
-    I like to make my assumptions and uncertainties explicit.
-  oss: >
-    I am passionate about \highlight{open-source software development},
-    and have contributed code to several large projects on GitHub (and started my own).
+    \highlight{Probabilistic reasoning and Bayesian approaches to decision-making}. Comfortable
+    reasoning under uncertainty, and making assumptions explicit.
   comm: >
-    A special interest in \highlight{effective communication}
-    through writing, oral presentations, and data visualization.
-    I take the quality of my publications seriously, and love to
-    present my work.
+    \highlight{Effective communication} through writing, presentations, and data
+    visualization --- including on technical blogs (e.g. the Tesseract blog) reaching
+    wide audiences.
 
 
 languages:
@@ -408,3 +405,10 @@ publications:
     doi: "10.21105/joss.02313"
   veros:
     doi: "10.5194/gmd-11-3299-2018"
+
+
+# Condensed publications blurb used by the short CV in place of the full bibliography.
+publications_summary: >
+  9 peer-reviewed publications and 2 preprints spanning scientific machine learning,
+  differentiable simulation, and physical oceanography including a first-author
+  paper in \emph{PNAS}.

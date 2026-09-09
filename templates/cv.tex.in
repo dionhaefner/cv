@@ -16,6 +16,11 @@
 \usepackage{tabularx}
 \usepackage{booktabs}
 \usepackage{multirow}
+\usepackage{needspace}
+
+% discourage widows/orphans and headings stranded at a page foot
+\widowpenalty=10000
+\clubpenalty=10000
 
 \usepackage[backend=biber,sorting=ymdt,maxnames=99]{biblatex}
 \bibliography{publications}
@@ -193,6 +198,7 @@
 
 		\VAR{item.description} %
 		%% if item.website
+		\newline\null\hfill
 		\href{\VAR{item.website}}{\shady{\VAR{item.website}}}
 		%% endif
 	%% endfor
@@ -204,6 +210,7 @@
 	\section{Programming and Technology}
 	\begin{description}
 	%% for tech in technology.values()
+	\needspace{3\baselineskip}
 	\item{\textbf{\VAR{tech.title}}} \VAR{tech["long-description"]}
 	%% endfor
 	\end{description}
