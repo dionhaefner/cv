@@ -16,5 +16,6 @@ contents:
     - madgod
 
   software:
+    - tesseract
     - veros
     - mpi4jax

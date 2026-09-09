@@ -13,9 +13,10 @@ contents:
     - madgod
 
   software:
+    - tesseract
     - veros
-    - terracotta
 
   technology:
+    - diffprog
     - ml
     - python

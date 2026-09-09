@@ -225,7 +225,8 @@
 	\end{items}
 	%% endif
 
-	\printbibliography[title=Peer-reviewed Publications]
+	\printbibliography[title=Peer-reviewed Publications, notkeyword=preprint]
+	\printbibliography[title=Preprints, keyword=preprint]
 
 	%% if personal.scholar
 	\vspace{0.8ex}

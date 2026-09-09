@@ -1,6 +1,6 @@
 personal:
   name: Dion Häfner
-  jobtitle: PhD ~|~ Programming Scientist ~|~ Scientific Programmer
+  jobtitle: PhD ~|~ Scientific ML & Differentiable Scientific Computing ~|~ Open-Source ~|~ R&D Lead
   address: Malmö, Sweden
   email: mail@dionhaefner.de
   github: dionhaefner
@@ -187,6 +187,15 @@ education:
 
 
 software:
+  tesseract:
+    title: Tesseract --- Universal, autodiff-native components for scientific computing
+    description: >
+      I am the lead developer of Tesseract-Core/JAX/torch, an open-source ecosystem that packages
+      heterogeneous scientific software (across languages, frameworks, and hardware) into
+      self-contained, containerized components with clean CLI / REST / Python interfaces.
+      Tesseracts expose derivatives, so gradients can flow end-to-end through
+      multi-tool pipelines that mix analytic adjoints, finite differences, and autodiff.
+    website: https://github.com/pasteurlabs/tesseract-core
   veros:
     title: Veros --- A high-performance ocean model in pure Python
     description: >
@@ -237,9 +246,28 @@ technology:
   ml:
     title: ML frameworks
     long-description: >
-      I am intimately familiar with modern machine learning and data workflows, and 
-      are a power user of the JAX library ecosystem. Also scikit-learn, Tensorflow / Keras, 
+      I am intimately familiar with modern machine learning and data workflows, and
+      am a power user of the JAX library ecosystem. Also scikit-learn, Tensorflow / Keras,
       and PyMC3.
+
+  diffprog:
+    title: Differentiable programming & simulation
+    long-description: >
+      Deep expertise in \highlight{automatic differentiation (AD)} and
+      \highlight{differentiable physics}: I build and compose experimental,
+      gradient-propagating simulators (forward-, reverse-, and higher-order mode AD,
+      custom adjoints and VJPs / JVPs, implicit differentiation) so that entire
+      scientific pipelines --- solvers, meshers, surrogates --- become end-to-end
+      optimizable. I combine these differentiable simulators with modern ML for
+      gradient-based inference, calibration, and design optimization.
+
+  agentic:
+    title: Agentic & AI-assisted workflows
+    long-description: >
+      Hands-on experience designing \highlight{agentic workflows} and LLM-driven
+      developer tooling: orchestrating coding agents, building custom tools and
+      multi-agent pipelines, and integrating them into research and engineering
+      practice to accelerate scientific software development.
 
   python:
     title: Python
@@ -282,6 +310,14 @@ talks:
       type: Presentation
       date: 02-05-2022
       venue: EGU webinar "Be ready to be a great conference presenter" (virtual)
+
+
+community:
+  diffsys-2025:
+    role: Co-organizer
+    venue: Differentiable Systems and Scientific Machine Learning workshop @ EurIPS 2025
+    date: 06-12-2025
+    url: https://differentiable-systems.github.io/workshop-eurips-2025/
 
 
 awards:
@@ -348,6 +384,16 @@ references:
 
 
 publications:
+  shape-opt:
+    doi: "10.48550/arXiv.2511.10761"
+    preprint: true
+  mosaic:
+    doi: "10.48550/arXiv.2606.27895"
+    preprint: true
+  tesseract:
+    doi: "10.21105/joss.08385"
+  tesseract-scipy:
+    doi: "10.25080/kvfm5762"
   rogue-symreg:
     doi: "10.1073/pnas.2306275120"
   veros-jax:

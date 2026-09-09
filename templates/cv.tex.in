@@ -246,6 +246,15 @@
 	\end{items}
 	%% endif
 
+	%% if community
+	\section{Community \& Service}
+	\begin{items}
+		%% for item in community.values()
+		\item ({\shadyfont \VAR{item.date.year}}) \VAR{item.role}, \VAR{item.venue}.
+		%% endfor
+	\end{items}
+	%% endif
+
 	%% if awards
 	\section{Awards \& Honors}
 	\begin{items}
@@ -255,7 +264,8 @@
 	\end{items}
 	%% endif
 
-	\printbibliography[title=Peer-reviewed Publications]
+	\printbibliography[title=Peer-reviewed Publications, notkeyword=preprint]
+	\printbibliography[title=Preprints, keyword=preprint]
 
 	%% if personal.scholar
 	\vspace{0.8ex}

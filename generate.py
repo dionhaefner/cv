@@ -130,6 +130,9 @@ def generate_bibliography(config, outdir):
             print("Warning: encountered publication without DOI or bibtex")
             continue
 
+        if pub.get("preprint"):
+            pubstr = tag_keyword(pubstr, "preprint")
+
         outstr.append(pubstr)
 
     outstr = "\n".join(outstr)
@@ -142,6 +145,29 @@ def generate_bibliography(config, outdir):
 
 
 refcounter = 0
+
+
+def tag_keyword(bibtex, keyword):
+    """Tag an entry with a biblatex keyword so it can be filtered on render.
+
+    Merges into an existing ``keywords`` field if present (some providers, e.g.
+    arXiv, already populate one), otherwise injects a fresh field.
+    """
+    if re.search(r"keywords\s*=\s*\{", bibtex):
+        return re.sub(
+            r"(keywords\s*=\s*\{)",
+            rf"\g<1>{keyword}, ",
+            bibtex,
+            count=1,
+        )
+
+    return re.sub(
+        r"(^\@\w+\{[^,]+,)",
+        rf"\1\n  keywords = {{{keyword}}},",
+        bibtex,
+        count=1,
+        flags=re.MULTILINE,
+    )
 
 
 def doi_to_bibtex(doi):
@@ -158,8 +184,9 @@ def doi_to_bibtex(doi):
         raise RuntimeError(f"got unexpected response for doi {doi}: {out}")
 
     # replace key with arbitrary unique value to avoid duplicates
+    # (match the whole key up to the comma; some keys, e.g. arXiv's, are URLs)
     global refcounter
-    out = re.sub(r"^\@(\w+)\{\w+", rf"@\1{{pub{refcounter}", out, count=1)
+    out = re.sub(r"^\@(\w+)\{[^,]+", rf"@\1{{pub{refcounter}", out, count=1)
     refcounter += 1
 
     # remove wrong braces from month fields
