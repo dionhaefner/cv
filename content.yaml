@@ -1,6 +1,6 @@
 personal:
   name: Dion Häfner
-  jobtitle: Scientific ML ~|~ Differentiable Simulation ~|~ HPC ~|~ Open Source
+  jobtitle: Differentiable Simulation ~|~ Scientific ML ~|~ HPC ~|~ Open Source
   address: Malmö, Sweden
   email: mail@dionhaefner.de
   github: dionhaefner
@@ -391,8 +391,27 @@ publications:
     doi: "10.48550/arXiv.2511.10761"
     preprint: true
   mosaic:
-    doi: "10.48550/arXiv.2606.27895"
-    preprint: true
+    bibtex: |
+      @inproceedings{mosaic,
+        title = {Mosaic: A Benchmark Suite for Differentiable Physics Solvers},
+        author = {Rehmann, Andrin and Zimmermann, Heiko and H{\"a}fner, Dion},
+        booktitle = {Advances in Neural Information Processing Systems (NeurIPS), Evaluations and Datasets Track},
+        year = {2026},
+        month = dec,
+        doi = {10.48550/arXiv.2606.27895}
+      }
+  amoc:
+    bibtex: |
+      @article{amoc,
+        title = {Data-Driven Insights Into the Deterministic and Stochastic Dynamics of Atlantic Meridional Overturning Circulation Transitions},
+        author = {Wu, Qi-fan and H{\"a}fner, Dion and Nuterman, Roman and Vettoretti, Guido and Jochum, Markus},
+        journal = {Geophysical Research Letters},
+        volume = {53},
+        number = {22},
+        year = {2026},
+        month = nov,
+        doi = {10.1029/2026GL124004}
+      }
   tesseract:
     doi: "10.21105/joss.08385"
   tesseract-scipy:
@@ -415,6 +434,6 @@ publications:
 
 # Condensed publications blurb used by the short CV in place of the full bibliography.
 publications_summary: >
-  9 peer-reviewed publications and 2 preprints spanning scientific machine learning,
+  11 peer-reviewed publications and 1 preprint spanning scientific machine learning,
   differentiable simulation, and physical oceanography including a first-author
   paper in \emph{PNAS}.
